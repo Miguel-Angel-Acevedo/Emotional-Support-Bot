@@ -1,0 +1,8 @@
+sounddevice
+soundfile
+numpy
+faster-whisper
+transformers
+torch
+librosa
+piper-tts
